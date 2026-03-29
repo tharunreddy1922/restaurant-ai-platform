@@ -1,0 +1,16 @@
+flask
+plotly
+pandas
+numpy
+scikit-learn
+transformers
+torch
+torchvision
+tqdm
+wordcloud
+textblob
+vaderSentiment
+matplotlib
+seaborn
+reportlab
+scipy

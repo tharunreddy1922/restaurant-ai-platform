@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "label_to_int": {
+    "Negative": 0,
+    "Neutral": 1,
+    "Positive": 2
+  },
+  "int_to_label": {
+    "0": "Negative",
+    "1": "Neutral",
+    "2": "Positive"
+  },
+  "accuracy": 0.9948,
+  "vader_accuracy": 0.78
+}
